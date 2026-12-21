@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Snooze excuse entry for make.fun.
 
-The joke treats the snooze button as a trip back into a
-dream to collect a signature. In the dream the boss has
-already agreed to a day off, so waking up too soon would
-lose the only copy of that promise. Asking the alarm for
-five extra minutes turns sleep into urgent admin work.
+The joke treats the snooze button as a quick trip back
+into a dream to collect a signature. In the dream the
+boss has already agreed to a day off, so waking up too
+soon would lose the only copy of that promise. Asking
+the alarm for five extra minutes turns sleep itself
+into urgent paperwork that cannot wait until morning.
 """
 
 from pathlib import Path
@@ -57,7 +58,7 @@ def run():
     payload = EXCUSE.encode("utf-8")
     destination = target_file()
     destination.write_bytes(payload)
-    # Confirm the bytes on disk are exactly the payload.
+    # Read back the file to confirm the on-disk bytes match.
     if destination.read_bytes() != payload:
         raise SystemExit("write verification failed")
     return 0
