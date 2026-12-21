@@ -1,16 +1,16 @@
-# snooze-excuse-v4
+# Snooze Excuse — v4
 
 [![make.fun · u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
 [![rank](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/z1ef/snooze-excuse-v4/rank.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
 [![reward](https://make.fun/badge/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403/z1ef/snooze-excuse-v4/reward.svg)](https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403)
 
-A one-line snooze-excuse program: it writes a single excuse line to entry.txt, in which the sleeper begs the alarm for five more minutes because a dream just granted today off — and the paperwork needs signing before the boss changes his mind.
+This tiny program produces one excuse for hitting snooze. The sleeper is not asking for laziness — a dream just delivered a day off from Mr. Alvarez, and five more minutes are needed to return and secure that promise in writing.
 
-## Run it
+Bounty page: https://make.fun/bounty/u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403
 
-```sh
-python3 main.py
-```
+## Usage
+
+Run `python3 main.py`. The program writes `entry.txt` into `$MAKEFUN_OUTPUT_DIR`, or into `/output` when that variable is unset. The file contains a single line with no trailing newline.
 
 ---
 
