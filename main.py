@@ -3,7 +3,7 @@
 # v4 is a deliberate revert to the v1 line. Blind round 1
 # scored this exact text 439898; the v3 replacement scored
 # only 363104 in round 2, so the proven line ships again,
-# byte for byte.
+# byte-for-byte.
 #
 # Why this line won its round: the sleeper was mid-dream
 # when the alarm rang, and the dream had just handed over
